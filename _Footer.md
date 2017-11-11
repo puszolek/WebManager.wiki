@@ -1,3 +1,2 @@
-_Paula Kochańska_
+Paula Kochańska
 _kochanska.paula@gmail.com_
-_https://www.linkedin.com/in/paulakochanska/_
