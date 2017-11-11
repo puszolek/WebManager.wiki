@@ -1,4 +1,4 @@
-# Welcome to the WebManager wiki!
+### Welcome to the WebManager wiki!
 
 This project is an assignment for classes "Advanced programming - C#" held at Faculty of Physics, Warsaw University of Technology.
 
